@@ -1,6 +1,6 @@
 {
   "name": "gh-repos",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "description": "Get one or all the owner repositories from GitHub.",
   "main": "lib/index.js",
   "directories": {
